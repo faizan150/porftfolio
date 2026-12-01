@@ -2,3 +2,27 @@
 /node_modules/
 /vendor/
 .env
+# Node dependencies
+node_modules/
+
+# Next.js generated files
+.next/
+out/
+
+# Laravel dependencies
+/vendor/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
