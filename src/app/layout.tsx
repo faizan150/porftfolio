@@ -1,0 +1,3 @@
+import type { Metadata } from 'next'; import './globals.css';
+export const metadata: Metadata = { title: 'Muhammad Faizan — PHP & Laravel Developer', description: 'Portfolio of Muhammad Faizan, a PHP and Laravel backend developer in Pakistan.', metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'), alternates: { canonical: '/' }, openGraph: { title: 'Muhammad Faizan — PHP & Laravel Developer', description: 'Secure, scalable Laravel applications and APIs.' } };
+export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) { return <html lang="en"><body>{children}</body></html>; }
