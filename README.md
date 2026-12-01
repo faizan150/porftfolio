@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Muhammad Faizan — Portfolio
 
 Professional portfolio for Muhammad Faizan, PHP & Laravel Backend Developer. Built with Next.js App Router, TypeScript, Tailwind CSS, and Lucide icons.
@@ -23,3 +24,6 @@ npm start
 ```
 
 Deploy directly to Vercel; set the same environment variables in Project Settings → Environment Variables, then redeploy. Keep `RESEND_API_KEY` server-only and never commit `.env.local`.
+=======
+# porftfolio
+>>>>>>> cc727514343b461f9afa1f84f58714f76fd84a5c
